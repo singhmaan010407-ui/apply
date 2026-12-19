@@ -1,0 +1,17 @@
+# Secrets & Local State
+.env
+outreach_agent/.env
+outreach_agent/data/
+*.db
+*.sqlite
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
